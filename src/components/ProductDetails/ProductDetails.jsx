@@ -70,8 +70,6 @@ const ProductDetails = () => {
                             <p className='details-price'>Price : ₹{Math.round(94 * detailsList.price)}</p>
                             <div className='btn-cont'>
                                 <button className='details-button' type='button' onClick={()=>onAddClick()}>Add to Cart</button>
-                                <br />
-                                <button className='details-button' type='button'>Buy Now</button>
                             </div>
                         </div>
                     </div>
