@@ -43,7 +43,7 @@
 .product-title{
     color: goldenrod;
     font-weight: bolder;
-    font-size: 27px;
+    font-size: 18px;
     margin-top: 10px;
     margin-bottom: 15px;
     font-family: 'cursive';
@@ -52,7 +52,7 @@
 .product-desc{
     color: #8F959F;
     font-weight: bold;
-    font-size: 21px;
+    font-size: 14px;
     font-family: 'cursive';
     text-align: left;
     margin-bottom: 10px;
@@ -62,14 +62,14 @@
     text-align: left;
     color: goldenrod;
     font-weight: bolder;
-    font-size: 24px;
+    font-size: 18px;
     font-family: 'cursive';
 }
 
 .rating-head{
     align-self: center;
     text-align: left;
-    font-size: 20px;
+    font-size: 16px;
     font-family: fantasy;
     font-weight: bolder;
     color: antiquewhite;
@@ -78,7 +78,7 @@
 .rating-value{
     align-self: center;
     text-align: left;
-    font-size: 15px;
+    font-size: 14px;
     font-family: fantasy;
     font-weight: bolder;
     color: antiquewhite;
@@ -92,7 +92,7 @@
     margin-left: 40px;
     font-style: italic;
     font-weight: bolder;
-    font-size: 55px;
+    font-size: 40px;
     color: #B08D36;
     font-family: cursive;
 }

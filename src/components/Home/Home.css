@@ -53,12 +53,12 @@
     color: #222222;
     font-family: 'Cinzel', serif;
     font-weight: bold;
-    font-size: 70px;
+    font-size: 52px;
 }
 
 .hero-para {
     text-align: left;
-    font-size: 30px;
+    font-size: 19px;
     padding-right: 50px;
     margin-top: 25px;
     color: #666666;
@@ -67,7 +67,7 @@
 
 .categ-head {
     text-align: left;
-    font-size: 60px;
+    font-size: 40px;
     margin-left: 20px;
     color: #B08D36;
     font-family: cursive;
@@ -75,7 +75,7 @@
 }
 
 .categ-para {
-    font-size: 28px;
+    font-size: 18px;
     font-weight: bold;
 }
 
@@ -102,7 +102,7 @@
 
 .explore-btn {
     width: 220px;
-    font-size: 22px;
+    font-size: 17px;
     font-weight: bold;
     padding: 20px;
     background-color: #E8E5E0;
@@ -126,14 +126,14 @@
     color: #222222;
     font-family: 'Cinzel', serif;
     font-weight: bold;
-    font-size: 10px;
+    font-size: 40px;
     margin-left: 20px;
     margin-top: 40px;
 }
 
 .categories-desc{
     text-align: left;
-    font-size: 20px;
+    font-size: 16px;
     padding-right: 50px;
     margin-top: 25px;
     margin-left: 20px;

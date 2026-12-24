@@ -1,7 +1,7 @@
 .no-orders-head{
     font-family: cursive;
     font-weight: bolder;
-    font-size: 25px;
+    font-size: 32px;
 }
 
 .orders-cont{
@@ -11,7 +11,7 @@
 }
 
 .order-main-head{
-    font-size: 60px;
+    font-size: 40px;
     padding-top: 15px;
     padding-left: 40px;
     font-style: italic;
@@ -21,7 +21,7 @@
 }
 
 .order-para{
-    font-size: 25px;
+    font-size: 20px;
     font-family: cursive;
     font-weight: bolder;
     color: rgb(87, 83, 6);
@@ -33,7 +33,7 @@
 .when-buy{
     color: lightgray;
     font-family: 'cursive';
-    font-size: 15px;
+    font-size: 14px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;

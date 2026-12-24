@@ -8,7 +8,7 @@
 }
 
 .not-found-head{
-    font-size: 30px;
+    font-size: 36px;
     font-family: fantasy;
     font-style: italic;
     color: rgb(246, 233, 211);
@@ -27,6 +27,6 @@
     border: none;
     cursor: pointer;
     font-weight: bold;
-    font-size: 12px;
+    font-size: 15px;
     margin-top: 10px;
 }

@@ -15,7 +15,7 @@
 }
 
 .web-name {
-    font-size: 30px;
+    font-size: 24px;
     color: lightgreen;
     padding-left: 50px;
     font-weight: bolder;
@@ -39,7 +39,7 @@
 }
 
 .link-head {
-    font-size: 27px;
+    font-size: 18px;
     padding-right: 18px;
     font-family: cursive;
     font-weight: bold;
@@ -56,7 +56,7 @@
 
 .search-bar{
     align-self: center;
-    font-size: 18px;
+    font-size: 15px;
     height: 45px;
     width: 400px;
     padding: 15px;

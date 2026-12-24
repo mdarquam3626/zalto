@@ -54,23 +54,25 @@ const ProductDetails = () => {
                 </div>
                 :
                 <div className='product-details-cont'>
-                    <img src={detailsList.image} alt={detailsList.title} className='product-details-image' />
-                    <div>
-                        <h1 className='details-title'>{detailsList.title}</h1>
-                        {detailsList.tags && detailsList.tags.length > 0 &&
-                            <p className='tags-cont'>
-                                {detailsList.tags.map(item => <span key={item} className='details-tag'>#{item} </span>)}
-                            </p>
-                        }
-                        <p className='details-brand'><span className='brand-text'>Brand</span> : {detailsList.brand}</p>
-                        <hr />
-                        <p className='details-desc'>{detailsList.description}</p>
-                        <hr />
-                        <p className='details-price'>Price : ₹{Math.round(94 * detailsList.price)}</p>
-                        <div className='btn-cont'>
-                            <button className='details-button' type='button' onClick={()=>onAddClick()}>Add to Cart</button>
-                            <br />
-                            <button className='details-button' type='button'>Buy Now</button>
+                    <div className='product-container'>
+                        <img src={detailsList.image} alt={detailsList.title} className='product-details-image' />
+                        <div>
+                            <h1 className='details-title'>{detailsList.title}</h1>
+                            {detailsList.tags && detailsList.tags.length > 0 &&
+                                <p className='tags-cont'>
+                                    {detailsList.tags.map(item => <span key={item} className='details-tag'>#{item} </span>)}
+                                </p>
+                            }
+                            <p className='details-brand'><span className='brand-text'>Brand</span> : {detailsList.brand}</p>
+                            <hr />
+                            <p className='details-desc'>{detailsList.description}</p>
+                            <hr />
+                            <p className='details-price'>Price : ₹{Math.round(94 * detailsList.price)}</p>
+                            <div className='btn-cont'>
+                                <button className='details-button' type='button' onClick={()=>onAddClick()}>Add to Cart</button>
+                                <br />
+                                <button className='details-button' type='button'>Buy Now</button>
+                            </div>
                         </div>
                     </div>
                 </div>}
