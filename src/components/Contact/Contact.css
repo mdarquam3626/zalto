@@ -1,0 +1,33 @@
+.big-contact-container{
+    background-color: rgb(16, 24, 24);
+    height: 92vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.contact-container{
+    background-color: black;
+    padding: 60px;
+    border-radius: 20px;
+    border-width: 2px;
+    border-color: gold;
+    border-style: dashed;
+}
+
+.header-title{
+    font-size: 50px;
+    color: #B08D36;
+    font-family: cursive;
+}
+
+.header-items{
+    font-size: 30px;
+    color: rgb(180, 176, 170);
+    padding-bottom: 10px;
+}
+
+.list-items{
+    color: #B08D36;
+    font-size: 20px;
+}

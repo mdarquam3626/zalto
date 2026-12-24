@@ -1,0 +1,47 @@
+.no-orders-head{
+    font-family: cursive;
+    font-weight: bolder;
+    font-size: 25px;
+}
+
+.orders-cont{
+    background-color: #EDE2D0;
+    min-height: 100vh;
+    padding-top: 1px;
+}
+
+.order-main-head{
+    font-size: 60px;
+    padding-top: 15px;
+    padding-left: 40px;
+    font-style: italic;
+    font-weight: bolder;
+    color: #B08D36;
+    font-family: cursive;
+}
+
+.order-para{
+    font-size: 25px;
+    font-family: cursive;
+    font-weight: bolder;
+    color: rgb(87, 83, 6);
+    text-shadow: 2px 2px 4px rgb(154, 154, 143);
+    margin-left: 40px;
+    padding-top: 20px;
+}
+
+.when-buy{
+    color: lightgray;
+    font-family: 'cursive';
+    font-size: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.orders-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding-left: 20px;
+}

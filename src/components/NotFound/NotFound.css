@@ -1,0 +1,32 @@
+.not-found-cont{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #000000;
+}
+
+.not-found-head{
+    font-size: 30px;
+    font-family: fantasy;
+    font-style: italic;
+    color: rgb(246, 233, 211);
+    font-weight: bolder;
+}
+
+.not-found-img{
+    width: 500px;
+}
+
+.not-found-btn{
+    background-color: red;
+    color: aliceblue;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 12px;
+    margin-top: 10px;
+}

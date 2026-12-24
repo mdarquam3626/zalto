@@ -1,0 +1,142 @@
+.home-cont {
+    background-color: #121318;
+    min-height: 100vh;
+    margin-top: 0px;
+    background-color: #EDE2D0;
+}
+
+.hero-container {
+    display: flex;
+    flex-direction: row;
+    /* height: 70vh; */
+}
+
+
+.hero-sub-cont {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 50px;
+    height: 60vh;
+    background-size: cover;
+}
+
+.categories-sec {
+    margin-top: 0px;
+    margin-left: 25px;
+    padding-bottom: 30px;
+    background-size: cover;
+    padding-top: 10px;
+    color: #E5E4E2;
+}
+
+.category-cont {
+    display: flex;
+    overflow: scroll;
+}
+
+.category-item {
+    background-color: #FFFFFF;
+    margin-left: 25px;
+    margin-top: 20px;
+    padding: 50px;
+    color: #0B0B0D;
+    border-radius: 10px;
+    border-style: solid;
+    border-color: gold;
+    padding-bottom: 10px;
+    cursor: pointer;
+}
+
+.hero-head {
+    text-align: left;
+    color: #222222;
+    font-family: 'Cinzel', serif;
+    font-weight: bold;
+    font-size: 70px;
+}
+
+.hero-para {
+    text-align: left;
+    font-size: 30px;
+    padding-right: 50px;
+    margin-top: 25px;
+    color: #666666;
+    font-family: Georgia, serif;
+}
+
+.categ-head {
+    text-align: left;
+    font-size: 60px;
+    margin-left: 20px;
+    color: #B08D36;
+    font-family: cursive;
+    font-weight: bold;
+}
+
+.categ-para {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.categ-img {
+    width: 150px;
+    margin-bottom: 20px;
+    border-radius: 50%;
+}
+
+.spinner-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20vh;
+    width: 100vw;
+}
+
+.hero-img {
+    height: 700px;
+    width: 700px;
+    margin-right: 30px;
+    margin-top: 20px;
+}
+
+.explore-btn {
+    width: 220px;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 20px;
+    background-color: #E8E5E0;
+    margin-top: 20px;
+    font-family: cursive;
+    border-radius: 10px;
+    border-style: solid;
+    border-color: gold;
+    cursor: pointer;
+}
+
+.explore-btn:hover {
+    background-color: #0B0B0D;
+    color: white;
+    font-weight: bolder;
+    border-color: black;
+}
+
+.categories-head{
+    text-align: left;
+    color: #222222;
+    font-family: 'Cinzel', serif;
+    font-weight: bold;
+    font-size: 10px;
+    margin-left: 20px;
+    margin-top: 40px;
+}
+
+.categories-desc{
+    text-align: left;
+    font-size: 20px;
+    padding-right: 50px;
+    margin-top: 25px;
+    margin-left: 20px;
+    color: #666666;
+    font-family: Georgia, serif;
+}
