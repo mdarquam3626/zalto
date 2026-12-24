@@ -4,7 +4,7 @@
 
 ## Live Demo
 
-- **Live Link:** _Not deployed yet — replace this with your live URL (e.g. `https://your-zalto-app.vercel.app`) once deployed._
+- **Live Link: https://zalto-sigma.vercel.app/ ** 
 
 ---
 
